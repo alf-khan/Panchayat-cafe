@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1511">
+  <meta name="description" content="Discover Panchayat Pramukh Cafe — good food, great chai and better conversations.">
+  <title>Panchayat Pramukh Cafe | Good Food. Great Chai.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Fixed navigation is intentionally subtle so the supplied poster stays dominant. -->
+  <header class="site-header" id="siteHeader">
+    <a class="header-brand" href="#home" aria-label="Panchayat Pramukh Cafe home">
+      <span class="brand-monogram">P</span>
+      <span class="brand-name">PANCHAYAT <small>PRAMUKH CAFE</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#ambience">The Cafe</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#story">Our Story</a>
+      <a class="nav-visit" href="#visit">Find Us <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- LANDING PAGE: uses the supplied Panchayat poster as the entire hero background. -->
+    <section class="hero" id="home" aria-label="Panchayat Pramukh Cafe">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <a class="hero-scroll" href="#ambience">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- AMBIENCE: three real cafe-photo crops supplied in the conversation. -->
+    <section class="section ambience-section" id="ambience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">STEP INSIDE</p>
+        <h1>A little place to <em>slow down.</em></h1>
+        <p class="section-intro">Come for a quick bite, stay for the conversations. There's always a seat at Panchayat.</p>
+      </div>
+
+      <div class="ambience-grid">
+        <figure class="ambience-card reveal">
+          <img src="assets/ambience-seating.jpg" alt="A seating corner inside Panchayat Pramukh Cafe" loading="lazy">
+          <figcaption><span>01</span> Your everyday adda</figcaption>
+        </figure>
+        <figure class="ambience-card reveal">
+          <img src="assets/ambience-dining.jpg" alt="A dining table and food inside Panchayat Pramukh Cafe" loading="lazy">
+          <figcaption><span>02</span> Made for good company</figcaption>
+        </figure>
+        <figure class="ambience-card reveal">
+          <img src="assets/ambience-tables.jpg" alt="Cafe tables and seating at Panchayat Pramukh Cafe" loading="lazy">
+          <figcaption><span>03</span> Settle in and enjoy</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MENU: menu items are stored in script.js so names, prices and images are easy to edit. -->
+    <section class="section menu-section" id="menu">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FROM OUR KITCHEN</p>
+        <h2>Something for <em>every craving.</em></h2>
+        <p class="section-intro">A few Panchayat favourites to get you started. Drop by to explore the full menu.</p>
+      </div>
+
+      <div class="menu-toolbar reveal">
+        <div class="menu-filters" role="group" aria-label="Filter menu items">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All favourites</button>
+          <button class="filter-button" type="button" data-filter="food" aria-pressed="false">Food</button>
+          <button class="filter-button" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+        </div>
+        <p class="menu-note">Menu prices are subject to change.</p>
+      </div>
+
+      <div class="menu-grid" id="menuGrid" aria-live="polite">
+        <!-- Cards are generated from the menuItems array in script.js. -->
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-inner reveal">
+        <div class="story-kicker">THE PANCHAYAT WAY</div>
+        <div class="story-copy">
+          <p class="eyebrow">GOOD FOOD. GREAT COMPANY.</p>
+          <h2>Jahan swaad bhi, <em>sukoon bhi.</em></h2>
+          <p>Panchayat Pramukh Cafe is a place to bring people together over comforting bites, refreshing drinks and a cup of chai. Whether it's a quick catch-up or a long conversation, make yourself at home.</p>
+          <a class="text-link" href="#visit">Come say hello <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit-section" id="visit">
+      <div class="visit-copy reveal">
+        <p class="eyebrow">YOUR TABLE IS WAITING</p>
+        <h2>Let's meet at <em>Panchayat.</em></h2>
+        <p class="section-intro">Find us, bring your people and make a little time for something delicious.</p>
+        <div class="visit-actions">
+          <a class="button button-primary" href="https://www.google.com/maps?q=26.8053137,83.3938388" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+          <span class="visit-hint">Update this section with the cafe's confirmed address, hours and phone number before publishing.</span>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          title="Map showing Panchayat Pramukh Cafe location"
+          src="https://www.google.com/maps?q=26.8053137,83.3938388&z=15&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">PANCHAYAT <span>PRAMUKH CAFE</span></a>
+    <p>Good food. Great chai. Better conversations.</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+    <small>© <span id="currentYear"></span> Panchayat Pramukh Cafe. All rights reserved.</small>
+  </footer>
+</body>
+</html>
